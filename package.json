@@ -1,0 +1,10 @@
+{
+  "name": "golden-crate-wholesale",
+  "version": "1.0.0",
+  "description": "Secure wholesale beer ordering application: Node.js, SQLite, vanilla JS, WhatsApp chat",
+  "main": "server.js",
+  "scripts": { "start": "node --no-warnings server.js", "test": "node test/api.test.js" },
+  "engines": { "node": ">=22.13" },
+  "license": "UNLICENSED",
+  "private": true
+}

@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Admin – Golden Crate Wholesale</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex">
+<link rel="stylesheet" href="/styles.css"></head>
+<body>
+<header><div class="w nav"><span class="brand">🍺 Admin dashboard</span><a class="btn o s" href="/">View shop</a><button class="btn o s" id="out" hidden>Log out</button></div></header>
+<main class="w"><section id="loginBox" class="w"><h2>Admin login</h2><form id="lf" class="box" novalidate><label for="em">Email</label><input id="em" type="email" autocomplete="username"><label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password"><p class="err" id="err" role="alert"></p><button class="btn full" type="submit">Log in</button></form></section>
+<section id="app" hidden><div class="kpis" id="kpis"></div><div class="tabs" id="tabs"></div><div id="view"></div></section></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/admin.js"></script></body></html>

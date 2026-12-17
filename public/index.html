@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Golden Crate Wholesale – Cameroon Beer Distributor</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Order Cameroon-made beers in bulk. Fast wholesale delivery for bars, restaurants, hotels and shops in Cameroon.">
+<meta name="theme-color" content="#3a2208">
+<link rel="stylesheet" href="/styles.css"></head>
+<body>
+<header id="hdr"><div class="w nav"><a class="brand" href="#top" id="brand">🍺 Golden Crate Wholesale</a>
+<a class="l" href="#catalogue">Catalogue</a><a class="l" href="#brands">Brands</a><a class="l" href="#how">How it works</a><a class="l" href="#delivery">Delivery</a><a class="l" href="#contact">Contact</a>
+<span id="acct"></span><button class="btn s" id="cartBtn" aria-label="Open cart">🛒 Cart (<span id="cnt">0</span>)</button></div></header>
+<main id="top">
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"><img src="/images/beerimages.jpeg" alt="" loading="eager"></div>
+  <div class="hero-overlay" aria-hidden="true"></div>
+  <div class="w hero-inner">
+    <p class="eyebrow reveal">🇨🇲 Cameroon's Trusted Beer Wholesaler</p>
+    <h1 class="reveal">Stock your business with <span class="gold">the best Cameroon beers.</span></h1>
+    <p class="lead reveal">From 33 Export to Castel, Mützig and Guinness — order crates in minutes and get fast delivery to your bar, hotel, restaurant or shop.</p>
+    <p class="hero-actions reveal"><a class="btn lt" href="#catalogue">Browse catalogue</a> <button class="btn ow" id="heroReg">Open a trade account</button> <a class="btn wa" id="heroWa" href="#" target="_blank" rel="noopener">💬 Order on WhatsApp</a></p>
+    <div class="stats reveal">
+      <div class="stat"><b data-count="12">0</b><span>Cameroon brands</span></div>
+      <div class="stat"><b data-count="500">0</b><span>+ partners served</span></div>
+      <div class="stat"><b>24–48h</b><span>delivery in major cities</span></div>
+      <div class="stat"><b>8%</b><span>max volume discount</span></div>
+    </div>
+  </div>
+  <a class="scroll-hint" href="#brands" aria-label="Scroll down">↓</a>
+</section>
+
+<section id="brands" class="section">
+  <div class="w">
+    <p class="eyebrow reveal">Made in Cameroon</p>
+    <h2 class="reveal">Proudly supplying Cameroon’s favorite beers</h2>
+    <p class="mu reveal section-lead">We source authentic, locally brewed beers from Cameroon’s top breweries — fresh stock, fair wholesale prices, delivered cold-chain ready.</p>
+    <div class="brand-strip reveal">
+      <div class="brand-pill"><span class="bicon">🍺</span><div><b>33 Export</b><small>Iconic Cameroonian lager</small></div></div>
+      <div class="brand-pill"><span class="bicon">🏔️</span><div><b>Castel Beer</b><small>Smooth &amp; refreshing</small></div></div>
+      <div class="brand-pill"><span class="bicon">🦁</span><div><b>Mützig</b><small>Premium taste</small></div></div>
+      <div class="brand-pill"><span class="bicon">🖤</span><div><b>Guinness</b><small>Rich &amp; bold stout</small></div></div>
+      <div class="brand-pill"><span class="bicon">🌾</span><div><b>Beaufort</b><small>Light &amp; crisp</small></div></div>
+      <div class="brand-pill"><span class="bicon">⚡</span><div><b>Booster</b><small>Energy &amp; character</small></div></div>
+    </div>
+    <div class="gallery reveal">
+      <figure class="gcard gcard-tall"><img src="/images/beerimages.jpeg" alt="Cameroon beer bottles" loading="lazy"><figcaption><b>Golden Lagers</b><span>Perfectly chilled, ready to serve</span></figcaption></figure>
+      <figure class="gcard"><img src="/images/mutzigimages.jpeg" alt="Mützig beer" loading="lazy"><figcaption><b>Premium Selection</b><span>Popular Cameroon favorites</span></figcaption></figure>
+      <figure class="gcard"><img src="/images/guinessimages.jpeg" alt="Guinness stout" loading="lazy"><figcaption><b>Bold Stouts</b><span>Rich, dark and full-bodied</span></figcaption></figure>
+      <figure class="gcard"><img src="/images/cratesimages.jpeg" alt="Beer crates" loading="lazy"><figcaption><b>Crate Deals</b><span>Wholesale prices, real savings</span></figcaption></figure>
+      <figure class="gcard"><img src="/images/Chill_boisson.png" alt="Chill drinks" loading="lazy"><figcaption><b>Refreshments</b><span>Something for every customer</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="catalogue" class="section alt">
+  <div class="w">
+    <p class="eyebrow reveal">Our Catalogue</p>
+    <h2 class="reveal">Order by the crate</h2>
+    <p class="mu reveal" id="catNote">Prices are per crate, in Central African francs.</p>
+    <div class="bar reveal"><input id="q" type="search" placeholder="Search beers..." aria-label="Search beers" maxlength="40"><select id="sort" aria-label="Sort"><option value="feat">Featured</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option><option value="abv">Strongest first</option></select></div>
+    <div class="bar reveal" id="cats" role="group" aria-label="Filter by type"></div>
+    <div class="grid" id="grid"></div>
+    <p id="none" class="mu" hidden>No beers match your search.</p>
+  </div>
+</section>
+
+<section id="how" class="section">
+  <div class="w">
+    <p class="eyebrow reveal">Simple &amp; fast</p>
+    <h2 class="reveal">How it works</h2>
+    <div class="steps">
+      <div class="step reveal"><div class="step-n">1</div><div class="step-icon">📋</div><h3>Create your account</h3><p class="mu">Register your business in under a minute. It's free and built for trade customers.</p></div>
+      <div class="step reveal"><div class="step-n">2</div><div class="step-icon">🛒</div><h3>Build your crate order</h3><p class="mu">Browse our catalogue, pick your Cameroon favorites and see your volume discount instantly.</p></div>
+      <div class="step reveal"><div class="step-n">3</div><div class="step-icon">💬</div><h3>Confirm on WhatsApp</h3><p class="mu">Place the order and send the summary to our team on WhatsApp. We confirm stock and delivery.</p></div>
+      <div class="step reveal"><div class="step-n">4</div><div class="step-icon">🚚</div><h3>Get fast delivery</h3><p class="mu">Receive your crates at your doorstep in Yaoundé, Douala and beyond. Cold, fresh, on time.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" class="section alt">
+  <div class="w">
+    <p class="eyebrow reveal">Save more when you buy more</p>
+    <h2 class="reveal">Volume pricing</h2>
+    <div class="cols">
+      <div class="box reveal"><table><tr><th>Crates per order</th><th>Discount</th></tr><tr><td>Up to 9</td><td>Standard price</td></tr><tr><td>10–24</td><td><span class="disc">3% off</span></td></tr><tr><td>25–49</td><td><span class="disc">5% off</span></td></tr><tr><td>50 or more</td><td><span class="disc hot">8% off</span></td></tr></table></div>
+      <div class="box reveal"><h3>🤝 Trade terms</h3><p class="mu">Prices exclude any refundable crate and bottle deposit. Credit terms are available to approved accounts. The total is calculated securely by our server when you place the order.</p><p class="mu" style="margin-top:10px"><b>Free delivery</b> from 30 crates in Yaoundé &amp; Douala.</p></div>
+      <div class="box reveal highlight-box"><h3>💬 Need a custom quote?</h3><p class="mu">Planning an event, stocking a new venue, or ordering outside our main zones? We'll build a quote that fits.</p><p style="margin-top:14px"><a class="btn wa" id="quoteWa" href="#" target="_blank" rel="noopener">Chat on WhatsApp</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="delivery" class="section">
+  <div class="w">
+    <p class="eyebrow reveal">Reliable service</p>
+    <h2 class="reveal">Delivery, payment &amp; trust</h2>
+    <div class="cols">
+      <div class="box reveal feat-card"><div class="feat-icon">🚚</div><h3>Fast delivery</h3><p class="mu">Yaoundé and Douala in <b>24–48 hours</b>. Buea, Limbe and Bafoussam in 2–4 days. Other regions on request. Free delivery from 30 crates.</p></div>
+      <div class="box reveal feat-card"><div class="feat-icon">💳</div><h3>Flexible payment</h3><p class="mu">Mobile money, bank transfer, cash on delivery or credit terms for approved accounts. No card details taken on this site — payment is arranged after confirmation.</p></div>
+      <div class="box reveal feat-card"><div class="feat-icon">✅</div><h3>Quality guaranteed</h3><p class="mu">Authentic Cameroon-made products, stored properly and handled with care. Every order is confirmed by a real person before dispatch.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section banner-section">
+  <div class="banner-bg" aria-hidden="true"><img src="/images/beerimages.jpeg" alt="" loading="lazy"></div>
+  <div class="banner-overlay" aria-hidden="true"></div>
+  <div class="w banner-inner reveal">
+    <p class="eyebrow">Ready to stock up?</p>
+    <h2>Great beer moves fast. <span class="gold">So do we.</span></h2>
+    <p class="lead">Join hundreds of businesses across Cameroon who trust Golden Crate for their beer supply.</p>
+    <p><a class="btn lt" href="#catalogue">Browse the catalogue</a> <a class="btn wa" id="bannerWa" href="#" target="_blank" rel="noopener">💬 WhatsApp us</a></p>
+  </div>
+</section>
+
+<section id="testimonials" class="section alt">
+  <div class="w">
+    <p class="eyebrow reveal">Trusted by businesses</p>
+    <h2 class="reveal">What our customers say</h2>
+    <div class="cols">
+      <div class="box reveal quote"><div class="stars">★★★★★</div><p>"Reliable delivery every time. Our bar in Douala never runs out of 33 Export and Castel. The WhatsApp ordering is so easy."</p><div class="who"><span class="avatar">PN</span><div><b>Patrick N.</b><span class="mu">Bar owner, Douala</span></div></div></div>
+      <div class="box reveal quote"><div class="stars">★★★★★</div><p>"Good prices, real volume discounts, and the team actually confirms everything before dispatch. Professional service."</p><div class="who"><span class="avatar">AM</span><div><b>Amina M.</b><span class="mu">Restaurant manager, Yaoundé</span></div></div></div>
+      <div class="box reveal quote"><div class="stars">★★★★★</div><p>"We stock Mützig, Guinness and Beaufort for our hotel. Golden Crate makes bulk ordering simple and the delivery is always on time."</p><div class="who"><span class="avatar">KT</span><div><b>Kevin T.</b><span class="mu">Hotel supervisor, Buea</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="section">
+  <div class="w narrow">
+    <p class="eyebrow reveal">Questions?</p>
+    <h2 class="reveal">Frequently asked questions</h2>
+    <details class="reveal"><summary>How does ordering work?</summary><p class="mu">Create a trade account, add crates to your cart and place the order. It is saved to your account and opens WhatsApp with your order summary. Our team confirms stock, price and delivery before dispatch.</p></details>
+    <details class="reveal"><summary>Which Cameroon beers do you supply?</summary><p class="mu">We supply popular locally brewed favorites including lagers, stouts, ales, wheat beers and non-alcoholic malt drinks — brands like 33 Export, Castel, Mützig, Guinness, Beaufort and more, depending on availability.</p></details>
+    <details class="reveal"><summary>Who can buy?</summary><p class="mu">We serve licensed businesses (bars, restaurants, hotels, shops, event planners) and customers aged 18 and over. We may verify your trade licence or tax number (NIU).</p></details>
+    <details class="reveal"><summary>Do you deliver outside Yaoundé and Douala?</summary><p class="mu">Yes. We deliver to Buea, Limbe and Bafoussam in 2–4 days, and can arrange delivery to other regions on request. Message us on WhatsApp for a quote.</p></details>
+    <details class="reveal"><summary>Can I cancel an order?</summary><p class="mu">Yes, while it is still pending, from "My orders". After confirmation, message us on WhatsApp with your reference and we'll assist you.</p></details>
+  </div>
+</section>
+
+<section id="contact" class="section alt">
+  <div class="w">
+    <p class="eyebrow reveal">Get in touch</p>
+    <h2 class="reveal">Contact us</h2>
+    <div class="cols">
+      <div class="box reveal contact-card">
+        <h3>Let's talk business</h3>
+        <p class="mu">Our sales team is ready to help you with orders, pricing, and delivery.</p>
+        <div class="contact-lines">
+          <div class="cline"><span class="cline-icon">💬</span><div><b>WhatsApp</b><a id="waLink" href="#" target="_blank" rel="noopener">Chat with our sales team</a></div></div>
+          <div class="cline"><span class="cline-icon">📞</span><div><b>Phone / WhatsApp</b><span id="phoneLine" class="mu"></span></div></div>
+          <div class="cline"><span class="cline-icon">✉️</span><div><b>Email</b><span id="mail"></span></div></div>
+          <div class="cline"><span class="cline-icon">🕐</span><div><b>Hours</b><span class="mu">Mon – Sat, 7:30 to 18:00</span></div></div>
+          <div class="cline"><span class="cline-icon">📍</span><div><b>Service areas</b><span class="mu">Yaoundé, Douala, Buea, Limbe, Bafoussam &amp; beyond</span></div></div>
+        </div>
+        <p style="margin-top:16px"><a class="btn wa full" id="contactWa" href="#" target="_blank" rel="noopener">💬 Message us on WhatsApp</a></p>
+      </div>
+      <form class="box reveal" id="cf" novalidate>
+        <h3>Send a message</h3>
+        <label for="cn">Your name</label><input id="cn" maxlength="80" required autocomplete="name" placeholder="Your full name">
+        <label for="cp">Phone or WhatsApp</label><input id="cp" maxlength="20" required autocomplete="tel" inputmode="tel" placeholder="+237 683 343 944">
+        <label for="cm">Message</label><textarea id="cm" rows="4" maxlength="500" required placeholder="Tell us what you need..."></textarea>
+        <div class="hp" aria-hidden="true"><input id="cweb" tabindex="-1" autocomplete="off"></div>
+        <p class="err" id="cerr" role="alert"></p>
+        <button class="btn full" type="submit">Send message</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="w">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand big" id="footBrand">🍺 Golden Crate Wholesale</div>
+        <p class="mu">Your trusted partner for wholesale Cameroon beer. Quality drinks, fair prices, fast delivery.</p>
+        <div class="footer-wa"><a class="btn wa" id="footWa" href="#" target="_blank" rel="noopener">💬 Chat on WhatsApp</a></div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick links</h4>
+        <a href="#catalogue">Catalogue</a>
+        <a href="#brands">Cameroon Brands</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Volume pricing</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <span id="footPhone" class="mu"></span>
+        <span id="footEmail" class="mu"></span>
+        <span class="mu">Mon – Sat, 7:30 – 18:00</span>
+        <span class="mu">Yaoundé · Douala · Cameroon</span>
+      </div>
+      <div class="footer-col">
+        <h4>Our promise</h4>
+        <span class="mu">🇨🇲 100% Cameroon-made beers</span>
+        <span class="mu">🚚 Fast &amp; reliable delivery</span>
+        <span class="mu">💰 Fair wholesale pricing</span>
+        <span class="mu">🤝 Real human support</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="yr"></span> <span id="footName">Golden Crate Wholesale</span>. All rights reserved.</span>
+      <span class="mu">Please drink responsibly. For customers aged 18+.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="btn wa fab" id="fab" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬 <span class="fab-text">WhatsApp</span></a>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="pm" aria-labelledby="pmt"><div class="dh"><h2 id="pmt"></h2><button class="btn o s" data-close>Close</button></div><div class="db" id="pmb"></div></dialog>
+<dialog id="cart" aria-labelledby="ct"><div class="dh"><h2 id="ct">Your cart</h2><button class="btn o s" data-close>Close</button></div><div class="db" id="cb"></div></dialog>
+<dialog id="auth" aria-labelledby="aut"><div class="dh"><h2 id="aut">Trade account</h2><button class="btn o s" data-close>Close</button></div><div class="db">
+<div class="tabs"><button class="pill" id="tLogin" aria-pressed="true">Log in</button><button class="pill" id="tReg" aria-pressed="false">Register</button></div>
+<form id="lf" novalidate><label for="l_em">Email</label><input id="l_em" type="email" maxlength="120" autocomplete="username" required><label for="l_pw">Password</label><input id="l_pw" type="password" maxlength="100" autocomplete="current-password" required><p class="err" id="lErr" role="alert"></p><button class="btn full" type="submit">Log in</button></form>
+<form id="rf" novalidate hidden><div class="two"><div><label for="r_biz">Business name</label><input id="r_biz" maxlength="80" autocomplete="organization"></div><div><label for="r_con">Contact person</label><input id="r_con" maxlength="80" autocomplete="name"></div>
+<div><label for="r_em">Email</label><input id="r_em" type="email" maxlength="120" autocomplete="email"></div><div><label for="r_ph">Phone / WhatsApp</label><input id="r_ph" maxlength="20" autocomplete="tel" inputmode="tel" placeholder="+237 6XX XXX XXX"></div>
+<div><label for="r_lic">Trade licence or NIU</label><input id="r_lic" maxlength="40"></div><div><label for="r_dob">Date of birth</label><input id="r_dob" type="date" autocomplete="bday"></div></div>
+<label for="r_adr">Business address</label><input id="r_adr" maxlength="150" autocomplete="street-address"><label for="r_pw">Password (10+ characters, letters and numbers)</label><input id="r_pw" type="password" maxlength="100" autocomplete="new-password">
+<label class="chk"><input type="checkbox" id="r_ok"> I am 18 or older and my business is licensed to trade alcohol.</label><p class="err" id="rErr" role="alert"></p><button class="btn full" type="submit">Create account</button></form></div></dialog>
+<dialog id="ck" aria-labelledby="ckt"><div class="dh"><h2 id="ckt">Checkout</h2><button class="btn o s" data-close>Close</button></div><div class="db"><div id="done" hidden></div>
+<form id="cof" novalidate><p class="mu" id="who"></p><div class="two"><div><label for="f_zone">Delivery area</label><select id="f_zone"></select></div><div><label for="f_dt">Preferred delivery date</label><input id="f_dt" type="date" required></div><div><label for="f_pay">Payment method</label><select id="f_pay"></select></div></div>
+<label for="f_adr">Delivery address</label><input id="f_adr" maxlength="150" required><label for="f_nt">Notes (optional)</label><textarea id="f_nt" rows="2" maxlength="300"></textarea>
+<label class="chk"><input type="checkbox" id="f_ok"> I confirm everyone receiving this order is 18 or older and my business is licensed.</label><div class="sum mt" id="ckSum"></div><p class="err" id="ckErr" role="alert"></p><button class="btn wa full" type="submit">Place order</button></form></div></dialog>
+<dialog id="od" aria-labelledby="odt"><div class="dh"><h2 id="odt">My orders</h2><button class="btn o s" data-close>Close</button></div><div class="db" id="odb"></div></dialog>
+<script src="/app.js"></script></body></html>
